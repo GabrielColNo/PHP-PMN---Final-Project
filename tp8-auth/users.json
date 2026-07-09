@@ -1,0 +1,9 @@
+[
+    {
+        "id": 1,
+        "nom": "Jean Dupont",
+        "email": "jean@email.com",
+        "mot_de_passe": "$2y$10$/Is/Mkq8P.PuhnvUZJM3Ou5bDWr6asvior0Xra.QRBFBAIvEU2YRS",
+        "date_inscription": "2026-07-09 10:00:00"
+    }
+]

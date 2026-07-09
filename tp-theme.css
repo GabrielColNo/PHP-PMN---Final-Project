@@ -1,0 +1,155 @@
+body {
+    margin: 0;
+    font-family: Tahoma, Verdana, sans-serif;
+    background: linear-gradient(150deg, #f3f7fa 0%, #dbe8f2 100%);
+    min-height: 100vh;
+    color: #1e2a35;
+}
+
+.page {
+    width: min(1100px, 94vw);
+    margin: 0 auto;
+    padding: 1.2rem 0 2rem;
+}
+
+.top-nav {
+    margin-bottom: 1rem;
+    padding: 0.7rem;
+    background: rgba(255, 255, 255, 0.72);
+    border: 1px solid #d7e1e9;
+    border-radius: 14px;
+    box-shadow: 0 10px 24px rgba(31, 60, 87, 0.08);
+    display: flex;
+    gap: 0.55rem;
+    flex-wrap: wrap;
+}
+
+.top-nav a,
+.top-nav strong {
+    text-decoration: none;
+    font-weight: 700;
+    color: #2e4d64;
+    border: 1px solid #c7d7e4;
+    border-radius: 999px;
+    padding: 0.42rem 0.8rem;
+    background: #f6fbff;
+}
+
+.top-nav strong {
+    background: #0f7a59;
+    border-color: #0f7a59;
+    color: #ffffff;
+}
+
+.hero,
+.card {
+    background: #ffffff;
+    border: 1px solid #d7e1e9;
+    border-radius: 14px;
+    padding: 1rem;
+    box-shadow: 0 14px 30px rgba(31, 60, 87, 0.12);
+}
+
+.hero {
+    margin-bottom: 1rem;
+}
+
+.hero h1 {
+    margin: 0 0 0.4rem;
+}
+
+.hero p {
+    margin: 0;
+    color: #4c5d6b;
+}
+
+.stack {
+    display: grid;
+    gap: 0.9rem;
+}
+
+form {
+    display: grid;
+    gap: 0.65rem;
+}
+
+input,
+textarea,
+button,
+select {
+    width: 100%;
+    box-sizing: border-box;
+    border-radius: 8px;
+    border: 1px solid #bccad6;
+    padding: 0.6rem 0.7rem;
+    font-size: 1rem;
+    font-family: inherit;
+}
+
+textarea {
+    min-height: 120px;
+}
+
+button {
+    border: 0;
+    background: #0f7a59;
+    color: #ffffff;
+    cursor: pointer;
+    font-weight: 700;
+}
+
+button:hover {
+    background: #0b6348;
+}
+
+.notice {
+    margin: 0;
+    padding: 0.7rem;
+    border-radius: 8px;
+    background: #f7fafc;
+    border: 1px solid #d7e1e9;
+}
+
+.notice.error {
+    background: #fff0ef;
+    border-color: #f1c8c4;
+    color: #7d2f2a;
+}
+
+.notice.success {
+    background: #eaf8f1;
+    border-color: #b9e5d2;
+    color: #0b5c42;
+}
+
+.article {
+    border: 1px solid #d7e1e9;
+    border-radius: 10px;
+    padding: 0.8rem;
+    background: #f9fcff;
+}
+
+.link-row {
+    display: flex;
+    gap: 0.8rem;
+    flex-wrap: wrap;
+}
+
+.gallery {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 12px;
+}
+
+.gallery img {
+    width: 200px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 6px;
+    border: 1px solid #d9d9d9;
+}
+
+.item {
+    text-align: center;
+}
